@@ -29,7 +29,7 @@
 		"meow": "^14.1.0"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.11",
+		"@biomejs/biome": "2.6.12",
 		"np": "^12.1.1"
 	},
 	"engines": {
